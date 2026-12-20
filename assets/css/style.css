@@ -446,7 +446,7 @@ body {
     margin: 0 auto;
 }
 
-.blog-card {
+.blog-card-image{display:block;margin:-24px -24px 20px;overflow:hidden;border-radius:12px 12px 0 0;aspect-ratio:16/9}.blog-card-image img{display:block;width:100%;height:100%;object-fit:cover}.blog-card {
     background: var(--panel-dark);
     border: 1px solid var(--border-color);
     border-radius: 12px;
@@ -596,3 +596,5 @@ body {
         max-width: 1200px;
     }
 }
+
+.blog-diagram{margin:28px 0;padding:12px;background:var(--panel-dark);border:1px solid var(--border-color);border-radius:14px}.blog-diagram img{display:block;width:100%;height:auto;border-radius:8px}.blog-diagram figcaption{margin:8px 4px 0;color:var(--text-secondary);font-size:.85rem}
