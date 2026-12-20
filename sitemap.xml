@@ -634,11 +634,17 @@
 
     <loc>https://www.sentralyx.com/fiyatlandirma/</loc>
 
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
 
     <changefreq>monthly</changefreq>
 
     <priority>0.70</priority>
+
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/free-analiz.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-terminal.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/trial-kronometre.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-6-ay.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-yillik.webp</image:loc></image:image>
 
   </url>
 
@@ -646,11 +652,17 @@
 
     <loc>https://www.sentralyx.com/en/pricing/</loc>
 
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
 
     <changefreq>monthly</changefreq>
 
     <priority>0.65</priority>
+
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/free-analiz.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-terminal.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/trial-kronometre.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-6-ay.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-yillik.webp</image:loc></image:image>
 
   </url>
 
@@ -658,11 +670,17 @@
 
     <loc>https://www.sentralyx.com/ru/pricing/</loc>
 
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
 
     <changefreq>monthly</changefreq>
 
     <priority>0.65</priority>
+
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/free-analiz.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-terminal.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/trial-kronometre.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-6-ay.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.sentralyx.com/assets/img/pricing/full-yillik.webp</image:loc></image:image>
 
   </url>
 
